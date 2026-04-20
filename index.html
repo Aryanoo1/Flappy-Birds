@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Flap</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="start-screen" class="screen active">
+                <h1>NEON FLAP</h1>
+                <p>Press Space or Click to Jump</p>
+                <button id="start-btn">PLAY</button>
+            </div>
+            <div id="game-over-screen" class="screen">
+                <h2>SYSTEM FAILURE</h2>
+                <div class="score-display">
+                    <p>SCORE: <span id="final-score">0</span></p>
+                    <p>BEST: <span id="best-score">0</span></p>
+                </div>
+                <button id="restart-btn">REBOOT</button>
+            </div>
+            <div id="score-hud">0</div>
+        </div>
+    </div>
+    
+    <script src="particles.js"></script>
+    <script src="bird.js"></script>
+    <script src="pipe.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
